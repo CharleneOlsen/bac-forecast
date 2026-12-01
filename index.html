@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BAC test</title>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+  <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+</head>
+<body>
+  <h1>BAC test</h1>
+
+  <h2>You</h2>
+  <label>Age <input id="age" type="number" value="23"></label>
+  <label>Sex
+    <select id="sex">
+      <option value="female">female</option>
+      <option value="male">male</option>
+    </select>
+  </label>
+  <label>Height (cm) <input id="height" type="number" value="164"></label>
+  <label>Weight (kg) <input id="weight" type="number" value="63"></label>
+  <label>Food
+    <select id="food_in_stomach">
+      <option value="empty">empty</option>
+      <option value="snack">snack</option>
+      <option value="meal">meal</option>
+    </select>
+  </label>
+
+  <h2>Drink</h2>
+  <label>Type
+    <select id="drink_type">
+      <option value="beer">beer</option>
+      <option value="wine">wine</option>
+      <option value="shot">shot</option>
+    </select>
+  </label>
+  <label>Volume (ml) <input id="volume" type="number" value="500"></label>
+  <label>ABV (%) <input id="alcohol_percent" type="number" step="0.1" value="4.9"></label>
+  <label>Start (h) <input id="start_time" type="number" step="0.25" value="0"></label>
+
+  <button id="run">Simulate</button>
+  <div id="results">Loading Python…</div>
+
+  <script type="py" src="./main.py" config="./pyscript.json"></script>
+</body>
+</html>
